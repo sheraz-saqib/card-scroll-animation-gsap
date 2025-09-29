@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>animation</title>
+  <!-- tailwind cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <!-- main content -->
+    <div class="w-full min-h-[200dvh] relative">
+      <!-- top section -->
+       <div class="grid grid-cols-2 min-h-screen  px-20">
+        <!-- left side -->
+        <div class="flex justify-center items-start flex-col">
+          <h3 class="text-[6vw] text-[#828282] leading-15">Start Selling</h3>
+          <h3 class="text-[6vw] font-bold">Digital Services</h3>
+          <p class="text-xl font-medium text-[#00000080] ">We give you ready-made, automated digital products <span class="text-black">thatcu can resell under your own hame. No Cading, no experience, no tech setup needed.</span></p>
+          <button class="bg-black rounded-full text-white px-10 py-4 font-medium mt-5" >
+[Get Started  Free]
+          </button>
+        </div>
+        <!-- right side -->
+         <div class="">
+          <!-- empty -->
+         </div>
+       </div>
+      <!-- bottom section -->
+       <div class="min-h-screen flex  items-center flex-col section-2">
+        <!-- heading -->
+          <div class="w-full  flex justify-center items-center mt-5">
+            <h2 class="text-[4rem]">How It Works</h2>
+          </div>
+       </div>
+
+       <!-- ----------------------------------cards------------------------------------- -->
+       <div class="absolute w-full h-[25rem]  w-full top-[9%]  cards-section">
+        <div class="relative w-full h-full p-5 ">
+          <!-- card -1 -->
+           <div style="box-shadow: 0px 0px 30px 0px #00000040;" class="max-w-md h-full bg-white rounded-2xl rotate-[11.22deg] absolute card-1 right-[8%]"></div>
+          <!-- card -2 -->
+           <div style="box-shadow: 0px 0px 30px 0px #00000040;" class="min-w-md! h-full bg-white rounded-2xl rotate-[-12.99deg] absolute card-2 right-[8%]"></div>
+          <!-- card -3 -->
+           <div style="box-shadow: 0px 0px 30px 0px #00000040;" class="min-w-md h-full bg-white rounded-2xl  absolute card-3 right-[8%]"></div>
+        </div>
+       </div>
+       <!-- ----------------------------------cards----------------------------------- -->
+    </div>
+
+
+
+  <!-- js links -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
